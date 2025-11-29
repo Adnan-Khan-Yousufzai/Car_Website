@@ -1,0 +1,331 @@
+:root {
+
+    --primary-color: rgb(255, 0, 0);
+    --secondary-color: rgba(189, 120, 1, 0.275);
+
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* font-family: Georgia, 'Times New Roman', Times, serif; */
+}
+
+
+
+.navbar {
+    background-color: rgb(4, 0, 0);
+    display: flex;
+    justify-content: space-between;
+    padding: 0 50px;
+    /* position: fixed; */
+    width: 100%;
+    position: fixed;
+    z-index: 22;
+
+
+}
+
+.nav_links>ul {
+    list-style: none;
+
+
+}
+
+.nav_links>ul>li>a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+
+}
+
+.logo>img {
+
+    width: 150px;
+}
+
+.nav_links>ul {
+    display: flex;
+    gap: 20px;
+    height: 100%;
+    align-items: center;
+}
+
+.nav_links>ul>li>a:hover {
+    background-color: rgba(255, 153, 0, 0.797);
+    box-shadow: 4px 4px 4px rgba(189, 120, 1, 0.275);
+    border-radius: 10px;
+    padding: 4px;
+
+}
+
+.header {
+    display: flex;
+    gap: 20px;
+    padding: 100px 50px;
+    background-color: rgb(255, 157, 0);
+
+
+}
+
+.hd_content {
+    width: 50%;
+}
+
+.hd_image {
+    width: 50%;
+}
+
+.hd_image:hover {
+    width: 50%;
+    transition: all 3s ease-in-out;
+    width: 150%;
+
+}
+
+
+
+.hd_image>img {
+    width: 100%;
+    animation-name: car;
+    animation-duration: 3s;
+    animation-timing-function: ease-in;
+    position: relative;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+@keyframes car {
+    0% {
+        right: 0;
+    }
+
+    100% {
+        right: 30px;
+    }
+}
+
+/* .hd_image>img:hover{
+    background-color: rgb(255, 0, 0);
+    border-radius: 5px;
+    box-shadow: 4px 4px 8px 6px rgb(255, 242, 0);
+    transition: all 2s ease-in;
+}
+ */
+
+
+
+.btn {
+    display: flex;
+    margin: 5px 0;
+    gap: 10px;
+}
+
+.btn>button:hover {
+    cursor: pointer;
+}
+
+.pera1 {
+    color: rgb(42, 43, 43);
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.pera2 {
+    margin-top: 10px;
+    text-align: center;
+}
+
+.primary_btn {
+    background-color: rgb(255, 8, 8);
+    color: ;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    color: aliceblue;
+    margin-top: 20px;
+
+}
+
+.primary_btn:hover {
+    box-shadow: 3px 3px 3px gray;
+    cursor: pointer;
+}
+
+.secondary_btn {
+
+    background-color: rgb(36, 2, 2);
+    color: aliceblue;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.secondary_btn:hover {
+    box-shadow: 3px 3px 3px gray;
+    cursor: pointer;
+}
+
+/* cardsection start */
+
+.cardsection {
+    padding: 20px 50px;
+    background-color: rgb(255, 157, 0);
+
+}
+
+.cardcontent {
+    padding: 20px;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.cardparent {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    flex-grow: 1;
+    padding: 20px;
+    border: 1px solid black;
+    border-radius: 8px;
+    box-shadow: 3px 3px 8px 5px rgb(255, 157, 0);
+    background-color: rgb(245, 109, 5);
+    box-shadow: 4px 4px 8px rgb(193, 116, 1);
+}
+
+.card>img {
+    width: 100%;
+    border-radius: 4px;
+    box-shadow: 4px 4px 6px rgb(112, 75, 1);
+    margin-bottom: 20px;
+}
+
+.card>button {
+    background-color: rgb(255, 8, 8);
+    color: ;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    color: aliceblue;
+    margin-top: 15px;
+}
+
+.card>button:hover {
+    box-shadow: 3px 3px 3px gray;
+    cursor: pointer;
+}
+
+
+/* cardsection end */
+
+
+.contantinfo {
+    display: flex;
+    padding: 45px;
+    flex-grow: 1;
+    gap: 20px;
+
+}
+
+.contantperant {
+    background-color: rgb(255, 120, 1);
+    color: aliceblue;
+    border-radius: 10px;
+    padding: 30px;
+    width: 50%;
+
+
+
+}
+
+.contantperant {
+    text-align: center;
+    gap: 20px;
+
+}
+
+
+.contantform {
+    background-color: rgb(255, 119, 0);
+    border-radius: 10px;
+    padding: 30px;
+    flex-grow: 1;
+    width: 50%;
+    border: 1px solid;
+    box-shadow: 4px 4px 6px rgb(153, 101, 3);
+
+
+}
+
+
+
+.contantform>form {
+    display: flex;
+    flex-direction: column;
+    margin-top: 15px;
+    gap: 20px;
+    
+}
+
+.contantform>form>input {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+
+}
+
+.contantform>h1 {
+    color: white;
+}
+
+.cardcontan {
+     background-color:  rgb(255, 157, 0);
+    text-align: center;
+      border: 1px solid black;
+}
+
+.footer {
+    background-color: rgb(255, 119, 0);
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    align-items: center;
+      border: 1px solid black;
+
+}
+
+.rights {
+    display: flex;
+    align-items: center;
+    color: aliceblue;
+}
+
+
+.icons {
+    display: flex;
+    align-items: center;
+    color: aliceblue;
+
+
+}
+.contantinfo{
+      background-color:  rgb(255, 157, 0);
+}
+
+.contantperant{
+    border: 1px solid black;
+    box-shadow: 4px 4px 6px rgb(179, 117, 2);
+}
+
+.contantform>form>button{
+    border: none;
+    border-radius: 5px;
+
+}
